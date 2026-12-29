@@ -1,0 +1,1 @@
+{"name":"stackkit-site","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@fontsource/ibm-plex-sans":"^6.0.1","@fontsource/jetbrains-mono":"^6.0.1","next":"^16.5.3","react":"^19.3.1","react-dom":"^19.3.1","simple-icons":"^16.42.0"}}
